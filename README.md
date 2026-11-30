@@ -13,7 +13,7 @@
 <br>
 
 <a href="https://playgama.com/game/tactical-move">
-  <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><rect width='24' height='24' rx='6' fill='%236C5CE7'/><path d='M8 6h5.5a4.5 4.5 0 0 1 0 9H11v3H8V6zm3 3v3h2.5a1.5 1.5 0 0 0 0-3H11z' fill='%23FFFFFF'/></svg>" alt="Playgama" width="24" height="24" valign="bottom"/>
+  <img src="https://www.google.com/s2/favicons?domain=playgama.com&sz=64" alt="Playgama" width="24" height="24" valign="bottom" />
   Playgama game page
 </a>
 
@@ -105,6 +105,5 @@
 ## Assets
 
 - **Sprites:** Drawn using [Piskel](https://www.piskelapp.com)
-- **Effects:** [BfXr](https://www.bfxr.net)
-- **Gunshot and reload sounds:** [Pixabay Sound Effects](https://pixabay.com/sound-effects)
+- **Effects:** [BfXr](https://www.bfxr.net) & [Pixabay Sound Effects](https://pixabay.com/sound-effects)
 - **Background music:** Made using [n-Track Studio 10](https://ntrack.com/digital-audio-workstation.php) (Demo version)
